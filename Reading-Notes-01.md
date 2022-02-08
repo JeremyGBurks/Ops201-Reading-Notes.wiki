@@ -1,4 +1,4 @@
-## Ops-201 Reading: 01: "How to Use System Restore"
+## Ops-201 Reading 01: "How to Use System Restore"
 
 ### Summary 
 
